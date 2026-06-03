@@ -1,0 +1,27 @@
+{
+  "name": "pharos-onboarding-compass",
+  "version": "1.0.0",
+  "description": "Multi-dimensional onboarding readiness analyzer for any wallet on the Pharos Network. Scores across 5 dimensions, assigns letter grade, detects persona, suggests next actions.",
+  "type": "module",
+  "main": "scripts/onboarding_compass.js",
+  "scripts": {
+    "start": "node scripts/onboarding_compass.js",
+    "compass": "node scripts/onboarding_compass.js"
+  },
+  "keywords": [
+    "pharos",
+    "blockchain",
+    "onboarding",
+    "wallet-analysis",
+    "agent-skill",
+    "viem"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
